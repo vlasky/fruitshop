@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FruitShop.Core", "FruitShop.Core\FruitShop.Core.csproj", "{ADC2FC33-D545-4231-A498-37C122BCA40F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FruitShop.Console", "FruitShop.Console\FruitShop.Console.csproj", "{416C234B-EF38-4B94-8495-01A8269A1CC4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FruitShop.Tests", "FruitShop.Tests\FruitShop.Tests.csproj", "{C8472503-E7BF-4A3B-97F6-31D8D3E929F4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ADC2FC33-D545-4231-A498-37C122BCA40F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ADC2FC33-D545-4231-A498-37C122BCA40F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ADC2FC33-D545-4231-A498-37C122BCA40F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ADC2FC33-D545-4231-A498-37C122BCA40F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{416C234B-EF38-4B94-8495-01A8269A1CC4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{416C234B-EF38-4B94-8495-01A8269A1CC4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{416C234B-EF38-4B94-8495-01A8269A1CC4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{416C234B-EF38-4B94-8495-01A8269A1CC4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C8472503-E7BF-4A3B-97F6-31D8D3E929F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C8472503-E7BF-4A3B-97F6-31D8D3E929F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C8472503-E7BF-4A3B-97F6-31D8D3E929F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C8472503-E7BF-4A3B-97F6-31D8D3E929F4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
