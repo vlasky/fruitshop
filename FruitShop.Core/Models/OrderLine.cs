@@ -7,6 +7,9 @@ public class OrderLine
 
     public OrderLine(Fruit fruit, decimal quantity)
     {
+        ArgumentNullException.ThrowIfNull(fruit);
+        ArgumentOutOfRangeException.ThrowIfNegativeOrZero(quantity);
+
         Fruit = fruit;
         Quantity = quantity;
     }

@@ -6,6 +6,8 @@ public class PerItemPricing : IPricingStrategy
 
     public PerItemPricing(decimal pricePerItem)
     {
+        ArgumentOutOfRangeException.ThrowIfNegative(pricePerItem);
+
         _pricePerItem = pricePerItem;
     }
 

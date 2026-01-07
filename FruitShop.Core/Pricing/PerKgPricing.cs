@@ -6,6 +6,8 @@ public class PerKgPricing : IPricingStrategy
 
     public PerKgPricing(decimal pricePerKg)
     {
+        ArgumentOutOfRangeException.ThrowIfNegative(pricePerKg);
+
         _pricePerKg = pricePerKg;
     }
 

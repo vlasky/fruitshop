@@ -8,6 +8,9 @@ public class Order
 
     public void AddLine(Fruit fruit, decimal quantity)
     {
+        ArgumentNullException.ThrowIfNull(fruit);
+        ArgumentOutOfRangeException.ThrowIfNegativeOrZero(quantity);
+
         _lines.Add(new OrderLine(fruit, quantity));
     }
 

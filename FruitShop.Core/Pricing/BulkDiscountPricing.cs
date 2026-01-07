@@ -8,6 +8,11 @@ public class BulkDiscountPricing : IPricingStrategy
 
     public BulkDiscountPricing(decimal pricePerKg, decimal discountThreshold, decimal discountPercent)
     {
+        ArgumentOutOfRangeException.ThrowIfNegative(pricePerKg);
+        ArgumentOutOfRangeException.ThrowIfNegativeOrZero(discountThreshold);
+        ArgumentOutOfRangeException.ThrowIfNegative(discountPercent);
+        ArgumentOutOfRangeException.ThrowIfGreaterThan(discountPercent, 100);
+
         _pricePerKg = pricePerKg;
         _discountThreshold = discountThreshold;
         _discountPercent = discountPercent;

@@ -9,6 +9,9 @@ public class Fruit
 
     public Fruit(string name, IPricingStrategy pricingStrategy)
     {
+        ArgumentException.ThrowIfNullOrWhiteSpace(name);
+        ArgumentNullException.ThrowIfNull(pricingStrategy);
+
         Name = name;
         PricingStrategy = pricingStrategy;
     }
